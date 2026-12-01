@@ -2,7 +2,7 @@
 
 Each StoryMapJS slide contains a headline and body text. Optionally, it can include embedded media — such as an image, a YouTube video, or a sound file — that sits above the headline.
 
-Use the template below to create your slides.   
+Download this template and use it to create your slides.   
 
 ## Title slide
 
